@@ -9,8 +9,7 @@ not affiliated with or endorsed by DeepSeek.
 
 ## The problem it solves
 
-When you proxy a GPT-family model into DeepSeek Harness (e.g. through
-`dsh-oai-oauth`) and grant the session full access (`/permission danger-full-access`),
+When you proxy a GPT-family model into DeepSeek Harness and grant the session full access (`/permission danger-full-access`),
 GPT tends to keep attaching the `sandbox_permissions` / `justification` arguments
 to `pwsh` / `bash` / `write` / `edit` calls — even though the system prompt says not to.
 
