@@ -1,0 +1,17 @@
+dsh-gpt-standard embeds an adapted copy of the DeepSeek Harness Standard agent
+preset from:
+
+  https://github.com/deepseek-ai/deepseek-harness
+
+DeepSeek Harness is distributed under the MIT License:
+
+  Copyright (c) 2026 DeepSeek
+
+The full MIT permission notice is included in this repository's LICENSE file.
+
+The `gpt-standard/agent.cordis.yml` composition in this repository is byte-for-byte
+the official `standard` preset with a single added plugin row
+(`gpt-escalation-guard.mjs`); the standard composition itself is unchanged.
+
+DeepSeek and DeepSeek Harness are names of their respective owner. This community
+project is not affiliated with or endorsed by DeepSeek.

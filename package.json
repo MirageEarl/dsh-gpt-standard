@@ -1,0 +1,14 @@
+{
+  "name": "dsh-gpt-standard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeepSeek Harness agent preset that adapts OpenAI/GPT proxy sessions to dsh's sandbox-escalation protocol",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

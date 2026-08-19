@@ -1,0 +1,2 @@
+name: GPT 适配模式
+description: 标准模式能力 + GPT 模型适配：自动剥离 pwsh/bash/write/edit 上无效的 sandbox_permissions 参数（满权限或同档/降档的升级请求），避免 "not strictly wider" 报错死循环；并注入 GPT 协议规则段。
